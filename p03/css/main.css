@@ -3,14 +3,6 @@
   Default styling for the style guide 
 */
 
-/* non-existent class for storing rgb values used later */
-.color-reference {
-  color: rgb(85, 229, 109);
-  color: rgb(237, 237, 75);
-  color: rgb(240, 70, 78);
-  color: rgb(67, 72, 239);
-}
-
 @font-face {
   font-family: quentin;
   src: url("../font/QuentinCaps.ttf");
@@ -35,6 +27,12 @@ body {
   margin-bottom: 6em;
   /* height: 100vh; */
   /* min-height: 100vh; */
+  font-size: large;
+  line-height: 1.6;
+}
+
+strong {
+  font-weight: bold;
 }
 
 /* from lecture */
@@ -88,7 +86,7 @@ code {
   padding: 0.8rem;
   color: white;
   background-color: black;
-  border-radius: 0.5rem 0.5rem 0 0;
+  border-radius: 0.5rem;
   text-decoration: none;
   transition-property: background-color;
   transition-duration: 0.5s;
@@ -290,13 +288,82 @@ li {
 .paraImage {
   display: flex;
   flex-direction: row;
+  max-width: 100%;
+  justify-self: center;
+
+  color: white;
+}
+
+.paraImage-home {
+  display: flex;
+  flex-direction: column;
   max-width: 80%;
   justify-self: center;
+  margin-top: 5%;
 }
 
 .paraImage-image {
   max-height: 100%;
   width: 40%;
+  border-radius: 8px;
+}
+
+@media (max-width: 1399px) {
+  .paraImage-image {
+    align-self: center;
+    width: 80%;
+  }
+}
+
+.paraImage-paragraph {
+  align-self: center;
+  text-decoration: none;
+}
+
+.paraImage-link {
+  text-decoration: none;
+  margin: 0.3em;
+}
+
+.paraImage-link-body:hover,
+.paraImage-link-body:focus {
+  background-color: gray;
+  border-style: solid;
+  border-color: gray;
+  border-width: 0.3em;
+  border-radius: 8px;
+}
+
+.paraImage-link-body-container {
+  display: flex;
+  flex-direction: column;
+  margin-left: 0.2em;
+}
+
+.home-bio {
+  /* border-style: solid;
+  border-radius: 8px;
+  border-width: 0.3em; */
+  padding: 0.5em;
+}
+
+.home-image {
+  /* background-color: red; */
+  /* width: 50%; */
+  border-radius: 8px;
+  max-width: 25%;
+  align-self: center;
+  /* min-width: 200px; */
+}
+
+@media (max-width: 1399px) {
+  .paraImage {
+    flex-direction: column;
+  }
+  .home-image {
+    max-width: 50%;
+    align-self: center;
+  }
 }
 
 /* @media (min-width: 1400px) {
@@ -339,9 +406,10 @@ li {
 }
 
 .page-container-center-home {
-  max-width: 45%;
+  /* max-width: 100%; */
   display: flex;
   flex-direction: row;
+  justify-content: space-evenly;
 }
 
 @media (max-width: 1399px) {
@@ -353,9 +421,24 @@ li {
 #index-title-container {
   display: flex;
   flex-direction: column;
+  align-items: center;
   /* align-content: center; */
+  /* justify-content: center; */
 }
 
 .index-title {
   align-self: center;
+}
+
+#project-listing-header {
+  justify-self: center;
+}
+
+#dungeon-container {
+  justify-self: center;
+  align-self: center;
+}
+
+#contact-top {
+  margin-top: 5em;
 }
