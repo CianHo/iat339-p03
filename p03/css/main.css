@@ -442,3 +442,19 @@ li {
 #contact-top {
   margin-top: 5em;
 }
+
+footer {
+  width: 75%;
+  background-color: white;
+  color: black;
+  justify-self: center;
+  border-radius: 8px;
+  align-content: center;
+  display: flex;
+  justify-content: right;
+}
+
+.footer-item {
+  margin-left: 0.5em;
+  margin-right: 0.5em;
+}
